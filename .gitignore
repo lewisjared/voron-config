@@ -1,0 +1,7 @@
+# Backups
+printer-*.cfg
+*.zip
+*.bkp
+
+# Tuning outputs
+ShakeTune_results
